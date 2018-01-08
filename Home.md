@@ -8,8 +8,8 @@ La Global Terrorism Database (GTD) es una base de datos de código abierto que i
 Respuesta a las preguntas de la practica
 ## * Terrorismo_Global.R 
   Código en R utilizado para la limpieza, validación, análisis y representación de lo datos
-## * globalterrorismdb_0617dist.csv 
-Conjunto de datos en originales en formato .CSV
+## * globalterrorismdb_0617dist.7z 
+Conjunto de datos en originales en formato .CSV -- Comprimidos con 7-Zip debido al limite de 25 MB de Github
 ## * globalterrorismdb_0617dist_Clean.csv 
 Conjunto de datos en finales en formato .CSV
 # 3. Autor
